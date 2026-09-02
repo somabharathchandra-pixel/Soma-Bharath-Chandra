@@ -85,9 +85,9 @@
 
 📧 Email: somabharathchandra@gmail.com
 
-💼 LinkedIn: YOUR_LINKEDIN_URL
+💼 LinkedIn:  linkedin.com/in/bharath-chandra-soma-8445b9224 
 
-🌐 GitHub: https://github.com/YOUR_USERNAME
+🌐 GitHub: https://github.com/somabharathchandra-pixel
 
 ---
 
