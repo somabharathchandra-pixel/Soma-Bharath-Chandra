@@ -24,7 +24,6 @@
 ### Programming
 - Python
 - SQL
-
 ### Python Libraries
 - Pandas
 - NumPy
